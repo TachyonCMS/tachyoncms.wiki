@@ -7,7 +7,7 @@ This document will detail the cypress testing elements for the left drawer.
 **Test flow:**
 
 1. Toggle the drawer open (toggle-drawer-btn)
-2. Find the Storage API Login expansion item (drawer-toggle-storage-api-login-btn)
+2. Find the Storage API Login expansion item (drawer-storage-api-login-toggle-btn)
 3. Enter a unique nickname (drawer-storage-api-login-nickname-fld)
 4. Enter the default TachyonCMS Storage API address: `http://localhost:3333`  (drawer-storage-api-login-host-fld)
 5. Enter `admin` as the API Login  (drawer-storage-api-login-user-fld)
