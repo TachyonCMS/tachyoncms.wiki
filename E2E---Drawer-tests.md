@@ -34,5 +34,5 @@ This is only testable when choosing Electron as the browser.
 1. Toggle the new flow form in the drawer (drawer-toggle-new-flow-form).
 2. Enter a unique flow name
 3. Enter a unique flow title
-3. Enter a flow note (something relative tot he given test session is good)
+3. Enter a flow note (something relative to the given test session is good)
 4. Click "Open Flow" check box
