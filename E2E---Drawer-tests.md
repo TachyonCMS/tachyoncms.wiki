@@ -31,8 +31,9 @@ This is only testable when choosing Electron as the browser.
 
 ## Create New Flow
 
-1. Toggle the new flow form in the drawer (drawer-toggle-new-flow-form).
-2. Enter a unique flow name
-3. Enter a unique flow title
-3. Enter a flow note (something relative to the given test session is good)
-4. Click "Open Flow" check box
+1. Toggle the new flow form in the drawer (drawer-new-flow-form-toggle-btn).
+2. Enter a unique flow name (drawer-new-flow-form-name-fld)
+3. Enter a unique flow title (drawer-new-flow-form-title-fld)
+3. Enter a flow note (drawer-new-flow-form-note-fld)
+4. Click "Open Flow" check box (drawer-new-flow-form-open-flow-checkbox)
+5. Click "Submit" (drawer-new-flow-form-submit-btn)
